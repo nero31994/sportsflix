@@ -16,7 +16,7 @@ urls: dict[str, dict[str, str | float]] = {}
 
 TAG = "ROXIE"
 
-CACHE_FILE = Cache(TAG, exp=19_800)
+CACHE_FILE = Cache(TAG, exp=86_400)
 
 BASE_URL = "https://roxiestreams.su"
 
