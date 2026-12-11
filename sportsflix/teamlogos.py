@@ -34,7 +34,7 @@ import httpx
 from PIL import Image, ImageDraw, ImageFont
 
 LOGO_DIR = Path("logos")
-RAW_BASE = "https://raw.githubusercontent.com/nero31994/sportsflix/main/logos"
+RAW_BASE = "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos"
 TEAM_LOGO = "https://a.espncdn.com/i/teamlogos/{league}/500/{code}.png"
 SIZE = (400, 200)
 SLOT = (160, 160)

@@ -16,6 +16,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Checkout public logo repo
+        uses: actions/checkout@v4
+        with:
+          repository: nero31994/sportsflix-logos
+          token: ${{ secrets.LOGO_TOKEN }}
+          path: logo-repo
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -24,13 +31,24 @@ jobs:
         run: |
           pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          pip install playwright "selectolax<1.0" pytz "httpx[http2]" pillow
+          pip install playwright selectolax "httpx[http2]" pytz pillow
 
       - name: Install Playwright Chromium
         run: playwright install --with-deps chromium
 
       - name: Build Roxie M3U
         run: python -m sportsflix.build_m3u
+
+      - name: Push logos to public logo repo
+        run: |
+          mkdir -p logo-repo/logos
+          cp -n logos/*.png logo-repo/logos/ 2>/dev/null || true
+          cd logo-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update team logos"
+          git push
 
       - name: Commit playlist and cache
         run: |
