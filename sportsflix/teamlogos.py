@@ -90,8 +90,14 @@ def sport_logo(name: str, label: str) -> str:
 
 def matchup_logo(sport: str, event: str) -> str | None:
     """Build (once) a PNG with both team logos and 'vs', return its URL or None."""
-    if sport == "Fighting":
-        return sport_logo("fighting", "FIGHT")
+    badges = {
+        "Fighting": ("fighting", "FIGHT"),
+        "Racing": ("racing", "RACING"),
+        "Soccer": ("soccer", "SOCCER"),
+    }
+    if sport in badges:
+        name, label = badges[sport]
+        return sport_logo(name, label)
 
     if sport not in LEAGUES or " vs " not in event:
         return None
