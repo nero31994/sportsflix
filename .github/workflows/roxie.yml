@@ -31,7 +31,7 @@ jobs:
         run: |
           pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          pip install playwright selectolax "httpx[http2]" pytz pillow
+          pip install playwright "selectolax<1.0" "httpx[http2]" pytz pillow
 
       - name: Install Playwright Chromium
         run: playwright install --with-deps chromium
