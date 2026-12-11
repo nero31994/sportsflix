@@ -20,7 +20,7 @@ CACHE_FILE = Cache(TAG, exp=19_800)
 BASE_URL = "https://roxiestreams.su"
 
 # Zone the site lists game start times in. Change if the times look off.
-SOURCE_TZ = ZoneInfo("UTC")
+SOURCE_TZ = ZoneInfo("America/Los_Angeles")
 PH_TZ = ZoneInfo("Asia/Manila")
 
 SPORT_URLS = {
@@ -42,7 +42,7 @@ SPORT_URLS = {
 def to_ph_time(text: str) -> str | None:
     """Turn '11 Dec 2026, 8:00' into '8:00 am' in Philippine time."""
     try:
-        dt = datetime.strptime(text, "%d %b %Y, %H:%M")
+        dt = datetime.strptime(text, "%B %d, %Y %I:%M %p")
     except ValueError:
         return None
 
