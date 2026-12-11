@@ -65,8 +65,34 @@ def _team_image(league: str, code: str) -> Image.Image:
     return img
 
 
+def sport_logo(name: str, label: str) -> str:
+    """Build (once) a plain badge PNG for a whole category and return its URL."""
+    name_file = f"{name}.png"
+    path = LOGO_DIR / name_file
+
+    if not path.exists():
+        canvas = Image.new("RGBA", SIZE, (0, 0, 0, 0))
+        draw = ImageDraw.Draw(canvas)
+        font = _font(56)
+        x0, y0, x1, y1 = draw.textbbox((0, 0), label, font=font)
+        tw, th = x1 - x0, y1 - y0
+        draw.text(
+            (SIZE[0] // 2 - tw // 2 - x0, SIZE[1] // 2 - th // 2 - y0),
+            label,
+            font=font,
+            fill="white",
+        )
+        LOGO_DIR.mkdir(exist_ok=True)
+        canvas.save(path)
+
+    return f"{RAW_BASE}/{name_file}"
+
+
 def matchup_logo(sport: str, event: str) -> str | None:
     """Build (once) a PNG with both team logos and 'vs', return its URL or None."""
+    if sport == "Fighting":
+        return sport_logo("fighting", "FIGHT")
+
     if sport not in LEAGUES or " vs " not in event:
         return None
 
