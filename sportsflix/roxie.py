@@ -93,7 +93,7 @@ async def get_events(cached_keys: list[str]) -> list[dict[str, str]]:
     for soup, url in soups:
         sport = next((k for k, v in SPORT_URLS.items() if v == url), "Live Event")
 
-        for row in soup.css("table#eventsTable tbody tr"):
+        for row in soup.css("table tr"):
             if not (a_tag := row.css_first("td a")):
                 continue
 
