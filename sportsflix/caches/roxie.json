@@ -187,5 +187,14 @@
     "id": "Soccer.Dummy.us",
     "link": "https://roxiestreams.su/soccer-streams-7",
     "ph_time": "Dec 12, 4:00 am"
+  },
+  "[NBA] San Antonio Spurs vs Boston Celtics (ROXIE)": {
+    "url": null,
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-sa-bos.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1797029100.0,
+    "id": "NBA.Basketball.Dummy.us",
+    "link": "https://roxiestreams.su/nba-streams-1",
+    "ph_time": "Dec 12, 9:00 am"
   }
 }
