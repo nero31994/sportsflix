@@ -17,6 +17,7 @@ def build_playlist(entries: dict) -> str:
             continue
 
         title = key.split("] ", 1)[1] if "] " in key else key
+        title = title.removesuffix(" (ROXIE)")
         group = key[1:].split("]", 1)[0] if key.startswith("[") else "Live Event"
 
         logo = entry.get("logo") or ""
