@@ -48,7 +48,8 @@ def to_ph_time(text: str) -> str | None:
         return None
 
     ph = dt.replace(tzinfo=SOURCE_TZ).astimezone(PH_TZ)
-    return ph.strftime("%I:%M %p").lstrip("0").lower()
+    hour = ph.hour % 12 or 12
+    return f"{ph:%b} {ph.day}, {hour}:{ph:%M} {ph:%p}".lower()
 
 
 async def process_event(
