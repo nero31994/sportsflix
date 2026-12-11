@@ -1,0 +1,191 @@
+{
+  "[Racing] Formula 1 - Abu Dhabi Grand Prix (ROXIE)": {
+    "url": "https://admin2.formaturamaxi.com.br/f1.m3u8",
+    "logo": "https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Racing.Dummy.us",
+    "link": "https://roxiestreams.su/f1",
+    "ph_time": "Dec 6, 9:00 pm"
+  },
+  "[Racing] Snowball Derby (ROXIE)": {
+    "url": "https://admin2.formaturamaxi.com.br/flo.m3u8",
+    "logo": "https://i.gyazo.com/4a5e9fa2525808ee4b65002b56d3450e.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Racing.Dummy.us",
+    "link": "https://roxiestreams.su/floracing-1",
+    "ph_time": "Dec 7, 3:00 am"
+  },
+  "[Fighting] FURY vs JOSHUA (ROXIE)": {
+    "url": "https://temp.formaturamaxi.com.br/ppv.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/ppv-streams-1",
+    "ph_time": "Dec 12, 1:30 am"
+  },
+  "[Fighting] WWE Wrestlepalooza (ROXIE)": {
+    "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/wwe-streams",
+    "ph_time": "Dec 12, 8:00 pm"
+  },
+  "[Fighting] PFL MENA 12: Al Khobar (ROXIE)": {
+    "url": "https://temp.formaturamaxi.com.br/ppv.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/ppv-streams-1",
+    "ph_time": "Dec 12, 11:00 pm"
+  },
+  "[Fighting] Monte Carlo Showdown VII (ROXIE)": {
+    "url": "https://temp.formaturamaxi.com.br/ppv2.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/ppv-streams-2",
+    "ph_time": "Dec 13, 2:00 am"
+  },
+  "[Fighting] UFC 335: Oliveira vs. Lopes (ROXIE)": {
+    "url": "https://temp.formaturamaxi.com.br/tnt.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/ufc",
+    "ph_time": "Dec 13, 6:00 am"
+  },
+  "[Fighting] WWE NXT TLC (ROXIE)": {
+    "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/wwe-streams",
+    "ph_time": "Dec 13, 8:00 am"
+  },
+  "[Fighting] Tszyu vs. Lara (ROXIE)": {
+    "url": "https://temp.formaturamaxi.com.br/ppv3.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Live.Event.us",
+    "link": "https://roxiestreams.su/ppv-streams-3",
+    "ph_time": "Dec 13, 8:00 am"
+  },
+  "[NBA] TBD vs TBD (ROXIE)": {
+    "url": "https://temp2.formaturamaxi.com.br/nba.m3u8",
+    "logo": "https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Basketball.Dummy.us",
+    "link": "https://roxiestreams.su/nba-streams-1",
+    "ph_time": "Dec 12, 9:00 am"
+  },
+  "[NHL] New York Rangers vs Detroit Red Wings (ROXIE)": {
+    "url": "https://temp2.formaturamaxi.com.br/nhl.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-nyr-det.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "NHL.Hockey.Dummy.us",
+    "link": "https://roxiestreams.su/nhl-streams-1",
+    "ph_time": "Dec 12, 8:00 am"
+  },
+  "[NHL] Calgary Flames vs Philadelphia Flyers (ROXIE)": {
+    "url": "https://tedesco.formaturamaxi.com.br/nhl2.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-cgy-phi.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "NHL.Hockey.Dummy.us",
+    "link": "https://roxiestreams.su/nhl-streams-2",
+    "ph_time": "Dec 12, 8:00 am"
+  },
+  "[NHL] New York Islanders vs Carolina Hurricanes (ROXIE)": {
+    "url": "https://temp2.formaturamaxi.com.br/nhl3.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-nyi-car.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "NHL.Hockey.Dummy.us",
+    "link": "https://roxiestreams.su/nhl-streams-3",
+    "ph_time": "Dec 12, 8:00 am"
+  },
+  "[NHL] Los Angeles Kings vs San Jose Sharks (ROXIE)": {
+    "url": "https://tedesco.formaturamaxi.com.br/nhl4.m3u8",
+    "logo": "https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-la-sj.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "NHL.Hockey.Dummy.us",
+    "link": "https://roxiestreams.su/nhl-streams-4",
+    "ph_time": "Dec 12, 11:00 am"
+  },
+  "[Soccer] Al Kholood vs Al Hilal (ROXIE)": {
+    "url": "https://tedesco.formaturamaxi.com.br/dep.m3u8",
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-1",
+    "ph_time": "Dec 11, 10:50 pm"
+  },
+  "[Soccer] Al Ittihad vs Al-Ahli (ROXIE)": {
+    "url": "https://tedesco.formaturamaxi.com.br/dep.m3u8",
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-1",
+    "ph_time": "Dec 12, 1:30 am"
+  },
+  "[Soccer] Hamburger SV vs Schalke 04 (ROXIE)": {
+    "url": null,
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-3",
+    "ph_time": "Dec 12, 3:30 am"
+  },
+  "[Soccer] Udinese vs Frosinone (ROXIE)": {
+    "url": null,
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-4",
+    "ph_time": "Dec 12, 3:45 am"
+  },
+  "[Soccer] Auxerre vs Toulouse (ROXIE)": {
+    "url": "https://admin.formaturamaxi.com.br/juve.m3u8",
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-5",
+    "ph_time": "Dec 12, 3:45 am"
+  },
+  "[Soccer] Elche vs Sevilla (ROXIE)": {
+    "url": "https://admin.formaturamaxi.com.br/benfica.m3u8",
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-6",
+    "ph_time": "Dec 12, 4:00 am"
+  },
+  "[Soccer] Bolton Wanderers vs Wrexham (ROXIE)": {
+    "url": null,
+    "logo": "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
+    "base": "https://roxiestreams.su",
+    "timestamp": 1796996520.0,
+    "id": "Soccer.Dummy.us",
+    "link": "https://roxiestreams.su/soccer-streams-7",
+    "ph_time": "Dec 12, 4:00 am"
+  }
+}
