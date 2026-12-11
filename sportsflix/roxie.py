@@ -1,6 +1,8 @@
 import asyncio
+from datetime import datetime
 from functools import partial
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 
 from playwright.async_api import Browser, Page, TimeoutError
 from selectolax.parser import HTMLParser
@@ -17,6 +19,10 @@ CACHE_FILE = Cache(TAG, exp=19_800)
 
 BASE_URL = "https://roxiestreams.su"
 
+# Zone the site lists game start times in. Change if the times look off.
+SOURCE_TZ = ZoneInfo("UTC")
+PH_TZ = ZoneInfo("Asia/Manila")
+
 SPORT_URLS = {
     # "March Madness": urljoin(BASE_URL, "march-madness"),
     "Racing": urljoin(BASE_URL, "motorsports"),
@@ -31,6 +37,17 @@ SPORT_URLS = {
         "Soccer",
     ]
 }
+
+
+def to_ph_time(text: str) -> str | None:
+    """Turn '11 Dec 2026, 8:00' into '8:00 am' in Philippine time."""
+    try:
+        dt = datetime.strptime(text, "%d %b %Y, %H:%M")
+    except ValueError:
+        return None
+
+    ph = dt.replace(tzinfo=SOURCE_TZ).astimezone(PH_TZ)
+    return ph.strftime("%I:%M %p").lstrip("0").lower()
 
 
 async def process_event(
@@ -105,11 +122,16 @@ async def get_events(cached_keys: list[str]) -> list[dict[str, str]]:
             if f"[{sport}] {event} ({TAG})" in cached_keys:
                 continue
 
+            # Second column holds the start time on these tables
+            cells = row.css("td")
+            start = cells[1].text(strip=True) if len(cells) > 1 else ""
+
             events.append(
                 {
                     "sport": sport,
                     "event": event,
                     "link": urljoin(BASE_URL, href),
+                    "ph_time": to_ph_time(start),
                 }
             )
 
@@ -164,6 +186,7 @@ async def scrape(browser: Browser) -> None:
                         "timestamp": now.timestamp(),
                         "id": tvg_id or "Live.Event.us",
                         "link": link,
+                        "ph_time": ev.get("ph_time"),
                     }
 
                     cached_urls[key] = entry

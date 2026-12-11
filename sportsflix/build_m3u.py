@@ -16,9 +16,14 @@ def build_playlist(entries: dict) -> str:
         if not url:
             continue
 
-        title = key.split("] ", 1)[1] if "] " in key else key
-        title = title.removesuffix(" (ROXIE)")
+        # key looks like "[NBA] Lakers vs Celtics (ROXIE)"
+        name = key.split("] ", 1)[1] if "] " in key else key
+        name = name.removesuffix(" (ROXIE)")
+
         group = key[1:].split("]", 1)[0] if key.startswith("[") else "Live Event"
+
+        ph_time = entry.get("ph_time")
+        title = f"{name} (PH {ph_time})" if ph_time else name
 
         logo = entry.get("logo") or ""
         tvg_id = entry.get("id") or "Live.Event.us"
