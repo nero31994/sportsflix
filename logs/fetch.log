@@ -57,3 +57,6 @@
 [2026-12-11 | 08:50:16] INFO     [sportsflix.roxie] URL 12) Captured M3U8                                                  (roxie.py:73)
 [2026-12-11 | 08:50:17] INFO     [sportsflix.roxie] URL 13) Captured M3U8                                                  (roxie.py:73)
 [2026-12-11 | 08:50:17] INFO     [sportsflix.roxie] Collected and cached 13 new event(s)                                   (roxie.py:176)
+[2026-12-11 | 09:08:40] INFO     [sportsflix.roxie] Loaded 44 event(s) from cache                                          (roxie.py:150)
+[2026-12-11 | 09:08:40] INFO     [sportsflix.roxie] Scraping from "https://roxiestreams.su"                                (roxie.py:152)
+[2026-12-11 | 09:08:41] INFO     [sportsflix.roxie] No new events found                                                    (roxie.py:202)
