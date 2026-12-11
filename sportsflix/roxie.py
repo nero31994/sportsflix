@@ -8,6 +8,7 @@ from playwright.async_api import Browser, Page, TimeoutError
 from selectolax.parser import HTMLParser
 
 from .utils import Cache, Time, get_logger, leagues, network
+from .teamlogos import matchup_logo
 
 log = get_logger(__name__)
 
@@ -176,6 +177,7 @@ async def scrape(browser: Browser) -> None:
                     sport, event = ev["sport"], ev["event"]
 
                     tvg_id, logo = leagues.get_tvg_info(sport, event)
+                    logo = matchup_logo(sport, event) or logo
 
                     key = f"[{sport}] {event} ({TAG})"
 
