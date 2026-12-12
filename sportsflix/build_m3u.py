@@ -37,10 +37,8 @@ def build_playlist(entries: dict) -> str:
             f'tvg-logo="{logo}" group-title="{group}",{title}'
         )
         lines.append(f"#EXTVLCOPT:http-user-agent={UA}")
-        if link:
-            lines.append(f"#EXTVLCOPT:http-referrer={link}")
-        if origin:
-            lines.append(f"#EXTVLCOPT:http-origin={origin}")
+        lines.append("#EXTVLCOPT:http-referrer=https://roxiestreams.su")
+        lines.append("#EXTVLCOPT:http-origin=https://roxiestreams.su")
         lines.append(url)
 
     return "\n".join(lines) + "\n"
