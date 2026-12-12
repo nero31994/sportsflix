@@ -51,6 +51,25 @@ def to_ph_time(text: str) -> str | None:
     return f"{ph:%b} {ph.day} @ {ph:%I:%M %p} PHT".upper()
 
 
+async def cookie_test(page, stream, url_num):
+    try:
+        import httpx
+        cookies = await page.context.cookies()
+        names = sorted({c["name"] for c in cookies})
+        ck = "; ".join(f"{c['name']}={c['value']}" for c in cookies)
+        base = {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+            "Referer": "https://roxiestreams.su/",
+            "Origin": "https://roxiestreams.su",
+        }
+        async with httpx.AsyncClient(follow_redirects=True, timeout=10) as c:
+            r1 = await c.get(stream, headers=base)
+            r2 = await c.get(stream, headers={**base, "Cookie": ck})
+        log.info(f"COOKIE_TEST {url_num}) no-cookie={r1.status_code} with-cookie={r2.status_code} cookie_names={names}")
+    except Exception as e:
+        log.warning(f"COOKIE_TEST {url_num}) error {e}")
+
+
 async def process_event(
     url: str,
     url_num: int,
@@ -88,6 +107,7 @@ async def process_event(
             log.warning(f"URL {url_num}) Could not find Clappr source")
             return
 
+        await cookie_test(page, stream, url_num)
         log.info(f"URL {url_num}) Captured M3U8")
         return stream
 
