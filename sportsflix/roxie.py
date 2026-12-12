@@ -41,15 +41,14 @@ SPORT_URLS = {
 
 
 def to_ph_time(text: str) -> str | None:
-    """Turn '11 Dec 2026, 8:00' into '8:00 am' in Philippine time."""
+    """Turn 'December 10, 2026 4:00 PM' into 'DEC 11 @ 08:00 AM PHT'."""
     try:
         dt = datetime.strptime(text, "%B %d, %Y %I:%M %p")
     except ValueError:
         return None
 
     ph = dt.replace(tzinfo=SOURCE_TZ).astimezone(PH_TZ)
-    hour = ph.hour % 12 or 12
-    return f"{ph:%b} {ph.day}, {hour}:{ph:%M} {ph:%p}".replace("AM", "am").replace("PM", "pm")
+    return f"{ph:%b} {ph.day} @ {ph:%I:%M %p} PHT".upper()
 
 
 async def process_event(
